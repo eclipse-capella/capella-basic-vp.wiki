@@ -4,7 +4,7 @@ The Performance viewpoint enables to simply describe the non-functional aspect o
 
 ## Scope ##
 
-Performance information can be added on a Logical/Physical Component or graphically in LAB/PAB diagrams.
+Performance information can be added on a Logical/PhysicalFunction, Logical/PhysicalFunctionExchange, and Logical/PhysicalFunctionalChain elements or graphically in LAB/PAB diagrams.
 
 ## Principles ##
 
@@ -18,8 +18,7 @@ Graphically, when:
 * Total Execution Time = Execution Limit: the Execution Limit is displayed in **orange**.
 * Total Execution Time > Execution Limit: the Execution Limit is displayed in **red**.
 
-![image](https://user-images.githubusercontent.com/34767327/126784531-df6c9583-22b9-45ce-8893-ae8428c7a278.png)
-
+![image](https://user-images.githubusercontent.com/1576016/154991093-4f5959be-8691-4364-be9a-8b2078d92cbd.png)
 
 ## Practice ##
 The Basic Performance viewpoint enriches the Capella palette with a new section composed of two icons:
