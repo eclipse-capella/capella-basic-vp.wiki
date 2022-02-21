@@ -18,9 +18,7 @@ Graphically, when:
 * Total price = Maximal Price: the Physical Component and associated annotation are displayed in **orange**.
 * Total price > Maximal Price: the Physical Component and associated annotation are displayed in **red**.
 
-
-![image](https://user-images.githubusercontent.com/34767327/126784880-951f3c9c-746b-450f-95fe-6cbba5f8e061.png)
-
+![image](https://user-images.githubusercontent.com/1576016/154990924-ea5975d4-b14c-488f-aad1-1b05a2f228ff.png)
 
 ## Practice ##
 The Basic Price viewpoint enriches the Capella palette with a new section composed of one icon:
