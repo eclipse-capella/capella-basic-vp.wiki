@@ -18,7 +18,7 @@ Graphically, when:
 * Total mass = Maximal Mass: the Physical Component and associated annotation are displayed in **orange**.
 * Total mass > Maximal Mass: the Physical Component and associated annotation are displayed in **red**.
 
-![image](https://user-images.githubusercontent.com/34767327/126784257-863095d9-0ee8-4e81-84cf-8975d02473ef.png)
+![image](https://user-images.githubusercontent.com/1576016/154991302-35d36d25-6b31-45c5-b0b5-f846fa4589d8.png)
 
 ## Practice ##
 The Basic Mass viewpoint enriches the Capella palette with a new section composed of one icon:
