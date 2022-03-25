@@ -6,12 +6,12 @@
 
 ## Installation
 
-* Apply the procedure of viewpoint installation.
+* Apply the [procedure of Viewpoint installation]( https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/Installation%20Guide/How%20to%20install%20Capella%20and%20Addons.mediawiki#Configuration_and_Extensibility).
 * Activate one or several basic viewpoints (see list of usage restrictions in the Use section below).
 
 ## Uninstallation
 
-* Apply the procedure of viewpoint uninstallation. 
+* Apply the procedure of [viewpoint uninstallation](https://github.com/eclipse/capella/blob/master/doc/plugins/org.polarsys.capella.ui.doc/html/Installation%20Guide/How%20to%20install%20Capella%20and%20Addons.mediawiki#Uninstallation). 
 
 ## Use
 
