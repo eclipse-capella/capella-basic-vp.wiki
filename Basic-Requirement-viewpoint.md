@@ -1,6 +1,6 @@
 [Introduction](https://github.com/eclipse/capella-basic-vp/blob/master/requirement/plugins/org.polarsys.capella.basic.requirement.doc/html/User%20Manual/Introduction.mediawiki)
 
-[How to manage requirements](https://github.com/eclipse/capella-basic-vp/blob/master/requirement/plugins/org.polarsys.capella.basic.requirement.doc/html/User%20Manual/Wizard.mediawiki)
+[Wizards](https://github.com/eclipse/capella-basic-vp/blob/master/requirement/plugins/org.polarsys.capella.basic.requirement.doc/html/User%20Manual/Wizard.mediawiki)
 
 [Validation](https://github.com/eclipse/capella-basic-vp/blob/master/requirement/plugins/org.polarsys.capella.basic.requirement.doc/html/User%20Manual/Validation.mediawiki)
 
