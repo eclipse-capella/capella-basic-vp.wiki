@@ -3,6 +3,7 @@
 * [Basic Mass viewpoint](https://github.com/eclipse/capella-basic-vp/wiki/Basic-Mass-Viewpoint)
 * [Basic Performance viewpoint](https://github.com/eclipse/capella-basic-vp/wiki/Basic-Performance-Viewpoint)
 * [Basic Price viewpoint](https://github.com/eclipse/capella-basic-vp/wiki/Basic-Price-Viewpoint)
+* [Basic Requirement viewpoint](https://github.com/eclipse/capella-basic-vp/wiki/Basic-Requirement-viewpoint)
 
 ## Installation
 
